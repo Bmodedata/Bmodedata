@@ -2,7 +2,7 @@
 - 👀 I’m interested in Data Analytics 
 - 🌱 I’m currently learning Power BI, Sql and Python
 - 💞️ I’m looking to collaborate on Projects and assignment
-- 📫 How to reach me bmodeclassic@gmail.com
+- 📫 How to reach me bmodetech@gmail.com
 
 <!---
 Bmodedata/Bmodedata is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
