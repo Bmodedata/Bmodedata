@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Bmodedata
+- 👋 Hi, I’m @Adebola
 - 👀 I’m interested in Data Analytics 
 - 🌱 I’m currently learning Power BI, Sql and Python
 - 💞️ I’m looking to collaborate on Projects and assignment
